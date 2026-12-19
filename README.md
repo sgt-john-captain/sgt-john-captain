@@ -7,7 +7,7 @@
 # EUGH.
 **helloooo ladies, gentlemen and everything in-between & beyond!!**
 
-✦ sign my [ata!](https://sergeantjohncaptain.atabook.org/) ✧ check my [prns.cc](https://pronouns.cc/@sgt.john_captain) ✦ my strawpage is a wip ✧
+✦ sign my [ata](https://sergeantjohncaptain.atabook.org/)!! ✧ check my [prns.cc](https://pronouns.cc/@sgt.john_captain)!! ✦ my strawpage is a wip ✧
 
 ![](https://i.pinimg.com/1200x/a9/b7/9c/a9b79cc1bf9e4e5416c0b9d039c4ebac.jpg)
 
